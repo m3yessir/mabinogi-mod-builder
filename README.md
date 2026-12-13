@@ -6,15 +6,23 @@ Choose your mods, adjust your FOV, and apply them together in one `.it` package.
 
 ## Download
 
-**Bundled mods:** Mooncrest 0.8.0 includes [Uiscias v1.66.0](https://github.com/Root50199/Uiscias/releases/tag/v1.66.0), plus Mooncrest’s exclusive mods.
+**Bundled mods:** Mooncrest 0.8.1 includes [Uiscias v1.66.0](https://github.com/Root50199/Uiscias/releases/tag/v1.66.0), with December 12 compatibility rebases for affected database mods, plus Mooncrest’s exclusive mods.
 
-### [Download Mooncrest 0.8.0 beta](https://github.com/m3yessir/mabinogi-mod-builder/releases/download/v0.8.0-beta/Mooncrest-0.8.0.zip)
+### [Download Mooncrest 0.8.1 beta](https://github.com/m3yessir/mabinogi-mod-builder/releases/download/v0.8.1-beta/Mooncrest-0.8.1.zip)
 
-[Release notes](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.8.0-beta) · [All releases](https://github.com/m3yessir/mabinogi-mod-builder/releases)
+[Release notes](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.8.1-beta) · [All releases](https://github.com/m3yessir/mabinogi-mod-builder/releases)
 
-Download **Mooncrest-0.8.0.zip** and extract the entire folder. The `mooncrest-app-v2` and `builder-data-v2` files are updater assets; GitHub’s **Source code** ZIP is not the ready-to-run app.
+Download **Mooncrest-0.8.1.zip** and extract the entire folder. The `mooncrest-app-v2` and `builder-data-v2` files are updater assets; GitHub’s **Source code** ZIP is not the ready-to-run app.
 
-## What’s new in 0.8.0
+## What’s new in 0.8.1
+
+- **December game-patch compatibility:** refreshes the item, race, title, production, and synthesis databases used by Main Title Hider, Shop Brownie Removal, both Bri HP Bars variants, Seed Icons, and Production Uncap.
+- **Startup fix:** the combined package was confirmed working in game after resolving “Item data is invalid.” Mooncrest’s rebuilt output matches all 956 files in that successful test.
+- **Existing behavior retained:** the original packer, FOV coverage, Rua helper, custom filenames, and other mod payloads are unchanged. No UI-layout experiments are included.
+
+**After updating:** close Mabinogi and Rua, check for an app or mods update, restart Mooncrest if prompted, then **Apply mods** using your existing package filename. Updating Mooncrest alone does not rebuild an installed `.it`. Replace test packages rather than keeping overlapping copies.
+
+## Previous update: 0.8.0
 
 - **October 15 game-patch compatibility:** updated bundled mods to Uiscias v1.66.0 and refreshed Mooncrest’s title and brownie edits against the current game data. Existing FOV coverage is retained.
 - **Custom package names:** choose your own name without a Mooncrest prefix. Mooncrest adds `_00001.it` when needed and preserves a valid numbered suffix. Invalid Windows filenames and the reserved `data_` prefix are rejected.
@@ -72,6 +80,7 @@ If you tested a combined title-test package, remove it from the game’s package
 
 | Version | Highlights |
 | --- | --- |
+| [0.8.1](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.8.1-beta) | December database compatibility; fixes “Item data is invalid” with refreshed mod databases. |
 | [0.8.0](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.8.0-beta) | October 15 game-patch compatibility, Uiscias v1.66.0, custom package names, and clearer replace/separate-install confirmation. |
 | [0.7.9](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.7.9-beta) | Rua security hardening, verified HTTPS game patching, account cleanup, and UI efficiency improvements. |
 | [0.7.8](https://github.com/m3yessir/mabinogi-mod-builder/releases/tag/v0.7.8-beta) | Tara shadow and expanded world/story/event FOV coverage; 104 added camera/region files. |
